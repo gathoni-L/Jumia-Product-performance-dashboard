@@ -61,7 +61,6 @@ The analysis was conducted using product-level data including:
 - Number of reviews  
 - Individual product performance  
 
-
 ##  Potential Applications
 
 - Pricing strategy optimization  
@@ -70,8 +69,5 @@ The analysis was conducted using product-level data including:
 - Inventory and merchandising decisions  
 - Customer behavior insights  
 
-
-## 📎 Conclusion
-This analysis shows that while discounts are important in e-commerce, they are not sufficient to drive customer engagement on their own. Product quality and customer satisfaction play a more significant role in attracting reviews and sustaining product performan
-*E-Commerce Data Analysis Project*
-
+##  Conclusion
+This analysis shows that while discounts are important in e-commerce, they are not sufficient to drive customer engagement on their own. Product quality and customer satisfaction play a more significant role in attracting reviews and sustaining product performance
